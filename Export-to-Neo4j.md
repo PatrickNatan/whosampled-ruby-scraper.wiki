@@ -2,7 +2,7 @@
 
 Using [Apoc Load JSON](https://neo4j.com/labs/apoc/4.1/import/load-json/)
 
-```
+```sql
 call apoc.load.json("pageTAGNAME.json")
 YIELD value
 MERGE (music:Song {name: value.name, year: value.year, genre: value.genre, artist: value.artist})
